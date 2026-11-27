@@ -1,0 +1,231 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:media="http://search.yahoo.com/mrss/" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Dummy Local News</title>
+    <link>https://YOUR-SITE.netlify.app/</link>
+    <atom:link href="https://YOUR-SITE.netlify.app/feed.xml" rel="self" type="application/rss+xml" />
+    <description>Fictional local news feed for e-mail size testing - version X (light)</description>
+    <language>en-gb</language>
+    <lastBuildDate>Fri, 27 Nov 2026 09:00:00 +0100</lastBuildDate>
+    <item>
+      <title>Lighthouse festival returns to Port Ellery</title>
+      <link>https://en.wikipedia.org/wiki/Lighthouse</link>
+      <guid isPermaLink="false">dummy-news-lighthouse-festival</guid>
+      <pubDate>Fri, 27 Nov 2026 09:00:00 +0100</pubDate>
+      <category>Local</category>
+      <description>The coastal town of Port Ellery will relight its 1872 lighthouse this weekend for the first festival since 2014.</description>
+      <enclosure url="https://picsum.photos/id/1015/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1015/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1015/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Library robot learns to recommend books</title>
+      <link>https://en.wikipedia.org/wiki/Public_library</link>
+      <guid isPermaLink="false">dummy-news-library-robot</guid>
+      <pubDate>Fri, 27 Nov 2026 08:15:00 +0100</pubDate>
+      <category>Local</category>
+      <description>Millbrook Public Library's shelving robot has started suggesting books, and readers say it is surprisingly good at it.</description>
+      <enclosure url="https://picsum.photos/id/0/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/0/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/0/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Alpine cheese wins regional prize</title>
+      <link>https://en.wikipedia.org/wiki/Cheesemaking</link>
+      <guid isPermaLink="false">dummy-news-mountain-cheese</guid>
+      <pubDate>Fri, 27 Nov 2026 07:30:00 +0100</pubDate>
+      <category>Local</category>
+      <description>The Brandt family dairy took gold at the Northern Cheese Awards with a cheese matured inside a disused railway tunnel.</description>
+      <enclosure url="https://picsum.photos/id/1080/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1080/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1080/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>New night bus links three towns</title>
+      <link>https://en.wikipedia.org/wiki/Night_bus_service</link>
+      <guid isPermaLink="false">dummy-news-night-bus</guid>
+      <pubDate>Fri, 27 Nov 2026 06:45:00 +0100</pubDate>
+      <category>Local</category>
+      <description>Weekend nights get easier for residents of Ashford Mills, Carrow and Bellingate with the launch of route N7.</description>
+      <enclosure url="https://picsum.photos/id/1071/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1071/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1071/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Rooftop garden feeds a neighbourhood</title>
+      <link>https://en.wikipedia.org/wiki/Community_gardening</link>
+      <guid isPermaLink="false">dummy-news-community-garden</guid>
+      <pubDate>Fri, 27 Nov 2026 06:00:00 +0100</pubDate>
+      <category>Local</category>
+      <description>What was once a leaking factory roof in Weston Quay is now one of the most productive community gardens in the county.</description>
+      <enclosure url="https://picsum.photos/id/1043/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1043/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1043/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>84-year-old finishes her 50th marathon</title>
+      <link>https://en.wikipedia.org/wiki/Marathon</link>
+      <guid isPermaLink="false">dummy-news-marathon-grandmother</guid>
+      <pubDate>Fri, 27 Nov 2026 05:15:00 +0100</pubDate>
+      <category>Local</category>
+      <description>Eleanor Voss started running at 61. On Sunday she completed her fiftieth marathon in just under six hours.</description>
+      <enclosure url="https://picsum.photos/id/1058/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1058/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1058/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Divers pull 300 bikes from the river</title>
+      <link>https://en.wikipedia.org/wiki/River_cleanup</link>
+      <guid isPermaLink="false">dummy-news-river-cleanup</guid>
+      <pubDate>Fri, 27 Nov 2026 04:30:00 +0100</pubDate>
+      <category>Local</category>
+      <description>This year's River Alde clean-up turned up a record haul, including an upright piano nobody can explain.</description>
+      <enclosure url="https://picsum.photos/id/1039/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1039/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1039/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Old Regent theatre reopens its doors</title>
+      <link>https://en.wikipedia.org/wiki/Theatre</link>
+      <guid isPermaLink="false">dummy-news-theatre-reopens</guid>
+      <pubDate>Fri, 27 Nov 2026 03:45:00 +0100</pubDate>
+      <category>Local</category>
+      <description>Velvet seats, a repainted ceiling and a new stage: the Old Regent is back.</description>
+      <enclosure url="https://picsum.photos/id/1067/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1067/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1067/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Owl webcam becomes local hit</title>
+      <link>https://en.wikipedia.org/wiki/Owl</link>
+      <guid isPermaLink="false">dummy-news-owl-webcam</guid>
+      <pubDate>Fri, 27 Nov 2026 03:00:00 +0100</pubDate>
+      <category>Local</category>
+      <description>Pupils at Fernhill Primary installed a nest camera last term. Now half the town watches it at dinner time.</description>
+      <enclosure url="https://picsum.photos/id/1024/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1024/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1024/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Winter market opens on Saturday</title>
+      <link>https://en.wikipedia.org/wiki/Christmas_market</link>
+      <guid isPermaLink="false">dummy-news-winter-market</guid>
+      <pubDate>Fri, 27 Nov 2026 02:15:00 +0100</pubDate>
+      <category>Local</category>
+      <description>The Greywell winter market returns to the cathedral square from Saturday.</description>
+      <enclosure url="https://picsum.photos/id/1011/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1011/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1011/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Jazz café celebrates 40 years</title>
+      <link>https://en.wikipedia.org/wiki/Jazz_club</link>
+      <guid isPermaLink="false">dummy-news-jazz-cafe</guid>
+      <pubDate>Fri, 27 Nov 2026 01:30:00 +0100</pubDate>
+      <category>Local</category>
+      <description>Since 1986, the Blue Kettle has hosted more than 6,000 concerts in a room barely bigger than a living room.</description>
+      <enclosure url="https://picsum.photos/id/1060/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1060/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1060/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Old railway becomes 22 km cycle path</title>
+      <link>https://en.wikipedia.org/wiki/Cycling_infrastructure</link>
+      <guid isPermaLink="false">dummy-news-cycling-path</guid>
+      <pubDate>Fri, 27 Nov 2026 00:45:00 +0100</pubDate>
+      <category>Local</category>
+      <description>The Tarnby–Holm greenway officially opens next week after two years of works.</description>
+      <enclosure url="https://picsum.photos/id/1018/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1018/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1018/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Teen invents leaf-powered sensor</title>
+      <link>https://en.wikipedia.org/wiki/Science_fair</link>
+      <guid isPermaLink="false">dummy-news-science-fair</guid>
+      <pubDate>Fri, 27 Nov 2026 00:00:00 +0100</pubDate>
+      <category>Local</category>
+      <description>Priya Natarajan's sensor runs on the electricity produced by bacteria breaking down leaves.</description>
+      <enclosure url="https://picsum.photos/id/1025/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1025/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1025/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Bakery shares its 100-year-old starter</title>
+      <link>https://en.wikipedia.org/wiki/Sourdough</link>
+      <guid isPermaLink="false">dummy-news-bakery-sourdough</guid>
+      <pubDate>Thu, 26 Nov 2026 23:15:00 +0100</pubDate>
+      <category>Local</category>
+      <description>A small bakery in Lyle Street is handing out pieces of its 1926 sourdough starter.</description>
+      <enclosure url="https://picsum.photos/id/1084/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1084/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1084/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Village earns dark-sky status</title>
+      <link>https://en.wikipedia.org/wiki/Dark-sky_movement</link>
+      <guid isPermaLink="false">dummy-news-stargazing</guid>
+      <pubDate>Thu, 26 Nov 2026 22:30:00 +0100</pubDate>
+      <category>Local</category>
+      <description>The village of Bramwick has been certified as a dark-sky community.</description>
+      <enclosure url="https://picsum.photos/id/1002/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1002/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1002/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Museum solves 90-year-old mystery</title>
+      <link>https://en.wikipedia.org/wiki/Museum</link>
+      <guid isPermaLink="false">dummy-news-museum-mystery</guid>
+      <pubDate>Thu, 26 Nov 2026 21:45:00 +0100</pubDate>
+      <category>Local</category>
+      <description>A trunk full of maps, letters and a brass compass has finally been traced to its owner.</description>
+      <enclosure url="https://picsum.photos/id/1036/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1036/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1036/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Island ferry goes fully electric</title>
+      <link>https://en.wikipedia.org/wiki/Electric_boat</link>
+      <guid isPermaLink="false">dummy-news-ferry-electric</guid>
+      <pubDate>Thu, 26 Nov 2026 21:00:00 +0100</pubDate>
+      <category>Local</category>
+      <description>Islanders on Carra now commute on a silent, battery-powered ferry.</description>
+      <enclosure url="https://picsum.photos/id/1053/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1053/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1053/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Care home chess club beats students</title>
+      <link>https://en.wikipedia.org/wiki/Chess_club</link>
+      <guid isPermaLink="false">dummy-news-chess-club</guid>
+      <pubDate>Thu, 26 Nov 2026 20:15:00 +0100</pubDate>
+      <category>Local</category>
+      <description>The Elmfield 'Kings and Queens' surprised a university team in a lively friendly match.</description>
+      <enclosure url="https://picsum.photos/id/1062/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1062/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1062/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Forgotten apple varieties replanted</title>
+      <link>https://en.wikipedia.org/wiki/Orchard</link>
+      <guid isPermaLink="false">dummy-news-orchard-heritage</guid>
+      <pubDate>Thu, 26 Nov 2026 19:30:00 +0100</pubDate>
+      <category>Local</category>
+      <description>Forty local apple varieties, some thought lost, have been grafted and replanted on a hillside above Cobham.</description>
+      <enclosure url="https://picsum.photos/id/1069/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1069/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1069/770/433" width="770" height="433" />
+    </item>
+    <item>
+      <title>Teen-run radio station goes on air</title>
+      <link>https://en.wikipedia.org/wiki/Community_radio</link>
+      <guid isPermaLink="false">dummy-news-radio-station</guid>
+      <pubDate>Thu, 26 Nov 2026 18:45:00 +0100</pubDate>
+      <category>Local</category>
+      <description>Eastgate's youngest broadcasters now have their own frequency.</description>
+      <enclosure url="https://picsum.photos/id/1074/770/433" type="image/jpeg" length="0" />
+      <media:content url="https://picsum.photos/id/1074/770/433" medium="image" type="image/jpeg" width="770" height="433" />
+      <media:thumbnail url="https://picsum.photos/id/1074/770/433" width="770" height="433" />
+    </item>
+  </channel>
+</rss>
